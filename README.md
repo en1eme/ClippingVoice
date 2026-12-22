@@ -1,0 +1,2 @@
+# ClippingVoice
+PlugIn CLIPPING VOICE LOGIC PRO
